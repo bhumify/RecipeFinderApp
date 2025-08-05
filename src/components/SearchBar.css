@@ -1,0 +1,27 @@
+
+
+.search{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.search input{
+   width:280px;
+   height:40px;
+   border-radius: 10px;
+   margin-top: 20px;
+   background-color: rgb(140, 133, 133); 
+   border: none;
+   align-items: center;
+   text-align: center;
+}
+
+
+.search ::placeholder{
+  color:white;
+  text-align: center;
+
+}
+

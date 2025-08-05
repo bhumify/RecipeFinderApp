@@ -1,0 +1,53 @@
+
+*{
+  margin:0;
+  box-sizing: border-box;
+  padding: 0;
+}
+.Home{
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width:100%;
+  height:100vh;
+  background-color:#FFFFF0;
+}
+
+.Home h1{
+  display: flex;
+  justify-content: center;
+  font-size: 96px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color:	#084444;
+  margin-bottom: 20px;
+}
+
+.Home b{
+  color:#821027;
+}
+
+.Home p{
+  display: flex;
+  font-size: 20px;
+ font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ color:#035d5d;
+}
+
+.Home button{
+  width:120px;
+  height:40px;
+  border:none;
+  border-radius: 10px;
+  background-color:#821027;
+  color:white;
+  margin-top: 60px;
+  transition: 0.4s;
+  cursor: pointer;
+
+}
+
+button:hover{
+  background-color: #024545;
+
+}
